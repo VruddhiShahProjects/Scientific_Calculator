@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module external.linked.project.id=":app" external.linked.project.path="$MODULE_DIR$/../../../app" external.root.project.path="$MODULE_DIR$/../../.." external.system.id="GRADLE" external.system.module.group="Scientific_Calculator" external.system.module.version="unspecified" type="JAVA_MODULE" version="4">
+  <component name="FacetManager">
+    <facet type="android-gradle" name="Android-Gradle">
+      <configuration>
+        <option name="GRADLE_PROJECT_PATH" value=":app" />
+        <option name="LAST_SUCCESSFUL_SYNC_AGP_VERSION" value="7.0.2" />
+        <option name="LAST_KNOWN_AGP_VERSION" value="7.0.2" />
+      </configuration>
+    </facet>
+    <facet type="android" name="Android">
+      <configuration>
+        <option name="SELECTED_BUILD_VARIANT" value="debug" />
+        <option name="ASSEMBLE_TASK_NAME" value="assembleDebug" />
+        <option name="COMPILE_JAVA_TASK_NAME" value="compileDebugSources" />
+        <afterSyncTasks>
+          <task>generateDebugSources</task>
+        </afterSyncTasks>
+        <option name="ALLOW_USER_CONFIGURATION" value="false" />
+        <option name="MANIFEST_FILE_RELATIVE_PATH" value="/src/main/AndroidManifest.xml" />
+        <option name="RES_FOLDER_RELATIVE_PATH" value="/src/main/res" />
+        <option name="RES_FOLDERS_RELATIVE_PATH" value="file://$MODULE_DIR$/../../../app/src/main/res;file://$MODULE_DIR$/../../../app/src/debug/res;file://$MODULE_DIR$/../../../app/build/generated/res/rs/debug;file://$MODULE_DIR$/../../../app/build/generated/res/resValues/debug" />
+        <option name="TEST_RES_FOLDERS_RELATIVE_PATH" value="file://$MODULE_DIR$/../../../app/src/androidTest/res;file://$MODULE_DIR$/../../../app/src/androidTestDebug/res;file://$MODULE_DIR$/../../../app/build/generated/res/rs/androidTest/debug;file://$MODULE_DIR$/../../../app/build/generated/res/resValues/androidTest/debug" />
+        <option name="ASSETS_FOLDER_RELATIVE_PATH" value="/src/main/assets" />
+      </configuration>
+    </facet>
+    <facet type="kotlin-language" name="Kotlin">
+      <configuration version="4" platform="JVM 1.8" allPlatforms="JVM [1.8]" useProjectSettings="false">
+        <compilerSettings>
+          <option name="additionalArguments" value="-Xallow-no-source-files" />
+        </compilerSettings>
+        <compilerArguments>
+          <option name="destination" value="$MODULE_DIR$/../../../app/build/tmp/kotlin-classes/debug" />
+          <option name="classpath" value="$MODULE_DIR$/../../../app/build/intermediates/compile_and_runtime_not_namespaced_r_class_jar/debug/R.jar;C:/Users/vrudd/.gradle/caches/transforms-3/cfc086982a28fcffb86a5792eaf40e39/transformed/material-1.6.0-api.jar;C:/Users/vrudd/.gradle/caches/transforms-3/541fbfbca3b5f0ac0934f256b9651c5b/transformed/appcompat-1.6.1-api.jar;C:/Users/vrudd/.gradle/caches/transforms-3/91615316a671f021b1c0b35610e750fb/transformed/jetified-viewpager2-1.0.0-api.jar;C:/Users/vrudd/.gradle/caches/transforms-3/f571ccf7d27b6208ae728d8fd9b8fc02/transformed/fragment-1.3.6-api.jar;C:/Users/vrudd/.gradle/caches/transforms-3/2a73884ba1ceeae8a944596365173a98/transformed/jetified-activity-1.6.0-api.jar;C:/Users/vrudd/.gradle/caches/transforms-3/7bde4b9c7a28e94c7d484a1cf783f97d/transformed/jetified-lifecycle-viewmodel-savedstate-2.5.1-api.jar;C:/Users/vrudd/.gradle/caches/transforms-3/61f0cbe5daa8bdcf27904cb52dd6588d/transformed/jetified-core-ktx-1.6.0-api.jar;C:/Users/vrudd/.gradle/caches/transforms-3/3c9463d1cb008e0d83e02865ec85b7eb/transformed/jetified-kotlinx-coroutines-core-jvm-1.6.1.jar;C:/Users/vrudd/.gradle/caches/transforms-3/9bf2a6b80fc54e219712803e1730bd87/transformed/jetified-kotlinx-coroutines-android-1.6.1.jar;C:/Users/vrudd/.gradle/caches/transforms-3/26c56bf1bae8ac16615a106edf32ddf7/transformed/jetified-kotlin-stdlib-jdk8-1.6.0.jar;C:/Users/vrudd/.gradle/caches/transforms-3/a7e73606cef6489a49157b69585b511b/transformed/jetified-kotlin-stdlib-jdk7-1.6.0.jar;C:/Users/vrudd/.gradle/caches/transforms-3/e8ce3743076f05908d825801fd27f008/transformed/jetified-savedstate-1.2.0-api.jar;C:/Users/vrudd/.gradle/caches/transforms-3/4546ac6fb5778f83ab43d7eb75f4ba83/transformed/jetified-appcompat-resources-1.6.1-api.jar;C:/Users/vrudd/.gradle/caches/transforms-3/1651ee906fd7d2b443d24dec930a50b1/transformed/drawerlayout-1.1.1-api.jar;C:/Users/vrudd/.gradle/caches/transforms-3/318f5eae0c8c635a0b6ef280ead3885b/transformed/coordinatorlayout-1.1.0-api.jar;C:/Users/vrudd/.gradle/caches/transforms-3/dab4f7226a8d9cdd4407f27514e98fc0/transformed/dynamicanimation-1.0.0-api.jar;C:/Users/vrudd/.gradle/caches/transforms-3/955a5159165d8e6325aa3777ed2e2587/transformed/recyclerview-1.1.0-api.jar;C:/Users/vrudd/.gradle/caches/transforms-3/cfc3e39d2e64ceb624f0a9d0fbd92489/transformed/transition-1.2.0-api.jar;C:/Users/vrudd/.gradle/caches/transforms-3/3e39ea21ae9dcd1329f0f9d6bdc7888a/transformed/vectordrawable-animated-1.1.0-api.jar;C:/Users/vrudd/.gradle/caches/transforms-3/1f866d62cecfb3d552b38b6651470aab/transformed/vectordrawable-1.1.0-api.jar;C:/Users/vrudd/.gradle/caches/transforms-3/ff65c865e1a512764b8f953ebaa6021d/transformed/viewpager-1.0.0-api.jar;C:/Users/vrudd/.gradle/caches/transforms-3/1e9f888f5f33df426309dbdcd658830d/transformed/customview-1.1.0-api.jar;C:/Users/vrudd/.gradle/caches/transforms-3/a036d8b666f8a4eca28140a91cdb1ce4/transformed/legacy-support-core-utils-1.0.0-api.jar;C:/Users/vrudd/.gradle/caches/transforms-3/df5c9b7b4726c661604e2497263cf91f/transformed/loader-1.0.0-api.jar;C:/Users/vrudd/.gradle/caches/transforms-3/6294dd23498b56e2ef7db39522582cb6/transformed/core-1.9.0-api.jar;C:/Users/vrudd/.gradle/caches/transforms-3/7fee2d06cac7480b2adfa9bc77f7d743/transformed/jetified-annotation-experimental-1.3.0-api.jar;C:/Users/vrudd/.gradle/caches/transforms-3/338d21f76293c99f0e40279facd6950d/transformed/lifecycle-viewmodel-2.5.1-api.jar;C:/Users/vrudd/.gradle/caches/transforms-3/708c4d696851535ce5dbd4a9ac7b817f/transformed/jetified-kotlin-stdlib-1.7.10.jar;C:/Users/vrudd/.gradle/caches/transforms-3/33910f598e582c3b51ad4e0a383fd581/transformed/jetified-kotlin-stdlib-common-1.7.10.jar;C:/Users/vrudd/.gradle/caches/transforms-3/446a8a579f31bf71cc8f1f35fb51ac44/transformed/jetified-annotations-13.0.jar;C:/Users/vrudd/.gradle/caches/transforms-3/d03bcde4044d20b6cc16c73f249f865e/transformed/cursoradapter-1.0.0-api.jar;C:/Users/vrudd/.gradle/caches/transforms-3/81fba4d76e3903cba59995f6704acd6d/transformed/cardview-1.0.0-api.jar;C:/Users/vrudd/.gradle/caches/transforms-3/c78cb92fc926707cdf442da837529d4b/transformed/lifecycle-runtime-2.5.1-api.jar;C:/Users/vrudd/.gradle/caches/transforms-3/5a079847dea35de3efbfd660da4f00eb/transformed/versionedparcelable-1.1.1-api.jar;C:/Users/vrudd/.gradle/caches/modules-2/files-2.1/androidx.collection/collection/1.1.0/1f27220b47669781457de0d600849a5de0e89909/collection-1.1.0.jar;C:/Users/vrudd/.gradle/caches/transforms-3/f8ddf491de10a901834edd505dfffa62/transformed/lifecycle-livedata-2.0.0-api.jar;C:/Users/vrudd/.gradle/caches/transforms-3/0dc93e65044a86a4951d3299fc5ffe6e/transformed/core-runtime-2.1.0-api.jar;C:/Users/vrudd/.gradle/caches/modules-2/files-2.1/androidx.arch.core/core-common/2.1.0/b3152fc64428c9354344bd89848ecddc09b6f07e/core-common-2.1.0.jar;C:/Users/vrudd/.gradle/caches/transforms-3/6a94d60c1d5e4193bdf407b03a75e022/transformed/lifecycle-livedata-core-2.5.1-api.jar;C:/Users/vrudd/.gradle/caches/modules-2/files-2.1/androidx.lifecycle/lifecycle-common/2.5.1/1fdb7349701e9cf2f0a69fc10642b6fef6bb3e12/lifecycle-common-2.5.1.jar;C:/Users/vrudd/.gradle/caches/transforms-3/c1191ea5bfd93f361aecde449d0657c2/transformed/interpolator-1.0.0-api.jar;C:/Users/vrudd/.gradle/caches/transforms-3/8de549c7094821e46acbab6de3bb1fd4/transformed/documentfile-1.0.0-api.jar;C:/Users/vrudd/.gradle/caches/transforms-3/4cbb5c670a6ba9e432f77dbaeba13cd8/transformed/localbroadcastmanager-1.0.0-api.jar;C:/Users/vrudd/.gradle/caches/transforms-3/ee6f3c6d1b1b9cd88fd0480561b1c130/transformed/print-1.0.0-api.jar;C:/Users/vrudd/.gradle/caches/modules-2/files-2.1/androidx.annotation/annotation/1.3.0/21f49f5f9b85fc49de712539f79123119740595/annotation-1.3.0.jar;C:/Users/vrudd/.gradle/caches/transforms-3/29316f8ec5012b5df7df7b8fafe82e85/transformed/constraintlayout-2.1.4-api.jar;C:/Users/vrudd/AppData/Local/Android/Sdk/platforms/android-34/android.jar;C:/Users/vrudd/AppData/Local/Android/Sdk/build-tools/30.0.2/core-lambda-stubs.jar" />
+          <option name="noStdlib" value="true" />
+          <option name="moduleName" value="app_debug" />
+          <option name="languageVersion" value="1.6" />
+          <option name="apiVersion" value="1.6" />
+          <option name="pluginOptions">
+            <array />
+          </option>
+          <option name="pluginClasspaths">
+            <array />
+          </option>
+          <option name="errors">
+            <ArgumentParseErrors />
+          </option>
+        </compilerArguments>
+      </configuration>
+    </facet>
+  </component>
+  <component name="NewModuleRootManager" LANGUAGE_LEVEL="JDK_1_8">
+    <output url="file://$MODULE_DIR$/../../../app/build/intermediates/javac/debug/classes" />
+    <output-test url="file://$MODULE_DIR$/../../../app/build/intermediates/javac/debugUnitTest/classes" />
+    <exclude-output />
+    <content url="file://$MODULE_DIR$/../../../app">
+      <sourceFolder url="file://$MODULE_DIR$/../../../app/build/generated/res/resValues/debug" type="java-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/../../../app/build/generated/source/buildConfig/debug" isTestSource="false" generated="true" />
+      <sourceFolder url="file://$MODULE_DIR$/../../../app/build/generated/source/buildConfig/debug" isTestSource="false" generated="true" />
+      <sourceFolder url="file://$MODULE_DIR$/../../../app/src/androidTest/java" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/../../../app/src/main/java" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/../../../app/src/main/res" type="java-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/../../../app/build/generated/ap_generated_sources/debug/out" isTestSource="false" generated="true" />
+      <sourceFolder url="file://$MODULE_DIR$/../../../app/src/test/java" isTestSource="true" />
+      <excludeFolder url="file://$MODULE_DIR$/../../../app/.gradle" />
+      <excludeFolder url="file://$MODULE_DIR$/../../../app/build" />
+    </content>
+    <orderEntry type="jdk" jdkName="Android API 34 Platform" jdkType="Android SDK" />
+    <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="library" scope="TEST" name="Gradle: junit:junit:4.13.2" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: org.hamcrest:hamcrest-core:1.3" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: org.hamcrest:hamcrest-integration:1.3" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: org.hamcrest:hamcrest-library:1.3" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.concurrent:concurrent-futures:1.0.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.google.code.findbugs:jsr305:2.0.2" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.google.guava:listenablefuture:1.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.squareup:javawriter:2.1.1" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: javax.inject:javax.inject:1" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.test.ext:junit:1.1.5@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.test.espresso:espresso-core:3.5.1@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.test:runner:1.5.2@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.test:core:1.5.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.test.services:storage:1.4.2@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.test:monitor:1.6.1@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.test:annotation:1.0.1@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.arch.core:core-runtime:2.0.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.tracing:tracing:1.0.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.test.espresso:espresso-idling-resource:3.5.1@aar" level="project" />
+    <orderEntry type="library" name="Gradle: org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.6.1" level="project" />
+    <orderEntry type="library" name="Gradle: org.jetbrains.kotlinx:kotlinx-coroutines-android:1.6.1" level="project" />
+    <orderEntry type="library" name="Gradle: org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.6.0" level="project" />
+    <orderEntry type="library" name="Gradle: org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.6.0" level="project" />
+    <orderEntry type="library" name="Gradle: org.jetbrains.kotlin:kotlin-stdlib:1.7.10" level="project" />
+    <orderEntry type="library" name="Gradle: org.jetbrains.kotlin:kotlin-stdlib-common:1.7.10" level="project" />
+    <orderEntry type="library" name="Gradle: org.jetbrains:annotations:13.0" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.collection:collection:1.1.0" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.arch.core:core-common:2.1.0" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.lifecycle:lifecycle-common:2.5.1" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.annotation:annotation:1.3.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.android.material:material:1.6.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.appcompat:appcompat:1.6.1@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.viewpager2:viewpager2:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.fragment:fragment:1.3.6@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.activity:activity:1.6.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.core:core-ktx:1.6.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.savedstate:savedstate:1.2.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.appcompat:appcompat-resources:1.6.1@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.drawerlayout:drawerlayout:1.1.1@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.coordinatorlayout:coordinatorlayout:1.1.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.dynamicanimation:dynamicanimation:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.recyclerview:recyclerview:1.1.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.transition:transition:1.2.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.vectordrawable:vectordrawable-animated:1.1.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.vectordrawable:vectordrawable:1.1.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.viewpager:viewpager:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.customview:customview:1.1.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.legacy:legacy-support-core-utils:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.loader:loader:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.core:core:1.9.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.annotation:annotation-experimental:1.3.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.lifecycle:lifecycle-viewmodel:2.5.1@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.cursoradapter:cursoradapter:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.cardview:cardview:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.lifecycle:lifecycle-runtime:2.5.1@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.versionedparcelable:versionedparcelable:1.1.1@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.lifecycle:lifecycle-livedata:2.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.arch.core:core-runtime:2.1.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.lifecycle:lifecycle-livedata-core:2.5.1@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.interpolator:interpolator:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.documentfile:documentfile:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.localbroadcastmanager:localbroadcastmanager:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.print:print:1.0.0@aar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.constraintlayout:constraintlayout:2.1.4@aar" level="project" />
+  </component>
+</module>
